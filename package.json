@@ -1,0 +1,22 @@
+{
+  "name": "bases",
+  "version": "0.0.1",
+  "description": "primera app desde cero node",
+  "license": "ISC",
+  "author": "luisferchx",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "axios": "^1.18.1",
+    "get-age": "^1.0.1",
+    "uuid": "^14.0.1"
+  }
+}
